@@ -1,0 +1,4 @@
+# Sample config — changes here do NOT require codeowner review.
+app:
+  name: test-app
+  debug: false

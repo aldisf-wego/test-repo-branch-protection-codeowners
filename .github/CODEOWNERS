@@ -1,0 +1,5 @@
+# Files/folders that require codeowner approval before merge.
+# Everything NOT listed here can be approved & merged by anyone.
+
+/src/    @aldisf-wego
+/infra/  @aldisf-wego
